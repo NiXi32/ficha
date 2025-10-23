@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Catastral Urbano Individual - Completa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ficha-container">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="header-left">
+                <img src="escudo.png" alt="Escudo">
+                <p>MUNICIPALIDAD DISTRITAL<br>AMARILIS<br>RUC Nº 20146009060</p>
+            </div>
+            <div class="header-center">
+                <h2>FICHA CATASTRAL URBANO INDIVIDUAL</h2>
+                <div class="cuc">
+                    <div class="num">01</div>
+                    <div class="titulo">CÓDIGO ÚNICO CATASTRAL - CUC</div>
+                </div>
+                <div class="cuc-cuadros">
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                    <div style="text-align: center; font-size: 17px;" class="editable" contenteditable="true"></div>
+                </div>
+            </div>
+            <div class="header-right">
+                <table>
+                    <tr>
+                        <td colspan="2">NÚMERO DE FICHA</td>
+                    </tr>
+                    <tr>
+                        <td>CONTADOR DE FICHAS</td>
+                        <td class="editable" contenteditable="true" style="width: 90px; text-align: center;"></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 02 -->
+        <div class="seccion-02">
+            <div class="num">02</div>
+            <div class="titulo">CÓDIGO DE REFERENCIA CATASTRAL / URBANO</div>
+            <div class="cero">0</div>
+        </div>
+
+        <!-- UBIGEO -->
+        <div class="ubigeo">
+            <div class="fila">
+                <div class="celda">DPTO.</div>
+                <div class="celda">PROV.</div>
+                <div class="celda">DIST.</div>
+                <div class="celda">SECTOR</div>
+                <div class="celda">MANZANA</div>
+                <div class="celda">LOTE</div>
+                <div class="celda">EDIFICA</div>
+                <div class="celda">ENTRADA</div>
+                <div class="celda">PISO</div>
+                <div class="celda">UNIDAD</div>
+                <div class="celda">DC</div>
+            </div>
+            <div class="fila">
+                <div class="celda">
+                    <select id="departamento" name="departamento">
+                        <option value="">Seleccione</option>
+                        <option value="Amazonas">Amazonas</option>
+                        <option value="Áncash">Áncash</option>
+                        <option value="Apurímac">Apurímac</option>
+                        <option value="Arequipa">Arequipa</option>
+                        <option value="Ayacucho">Ayacucho</option>
+                        <option value="Cajamarca">Cajamarca</option>
+                        <option value="Callao">Callao</option>
+                        <option value="Cusco">Cusco</option>
+                        <option value="Huancavelica">Huancavelica</option>
+                        <option value="Huánuco">Huánuco</option>
+                        <option value="Ica">Ica</option>
+                        <option value="Junín">Junín</option>
+                        <option value="La Libertad">La Libertad</option>
+                        <option value="Lambayeque">Lambayeque</option>
+                        <option value="Lima">Lima</option>
+                        <option value="Loreto">Loreto</option>
+                        <option value="Madre de Dios">Madre de Dios</option>
+                        <option value="Moquegua">Moquegua</option>
+                        <option value="Pasco">Pasco</option>
+                        <option value="Piura">Piura</option>
+                        <option value="Puno">Puno</option>
+                        <option value="San Martín">San Martín</option>
+                        <option value="Tacna">Tacna</option>
+                        <option value="Tumbes">Tumbes</option>
+                        <option value="Ucayali">Ucayali</option>
+                    </select>
+                </div>
+                <div class="celda">
+                    <select id="provincia" name="provincia">
+                        <option value="">Seleccione</option>
+                    </select>
+                </div>
+                <div class="celda">
+                    <select id="distrito" name="distrito">
+                        <option value="">Seleccione</option>
+                    </select>
+                </div>
+                <div class="celda"><input type="text" name="sector" placeholder="Sector"></div>
+                <div class="celda"><input type="text" name="manzana" placeholder="Manzana"></div>
+                <div class="celda"><input type="text" name="lote" placeholder="Lote"></div>
+                <div class="celda"><input type="text" name="edifica" placeholder="Edifica"></div>
+                <div class="celda"><input type="text" name="entrada" placeholder="Entrada"></div>
+                <div class="celda"><input type="text" name="piso" placeholder="Piso"></div>
+                <div class="celda"><input type="text" name="unidad" placeholder="Unidad"></div>
+                <div class="celda"><input type="text" name="dc" placeholder="DC"></div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 03 - 04 -->
+        <table>
+            <tr>
+                <td>03</td>
+                <td bgcolor="#87CEEB">CÓD. CONTRIBUYENTE DE RENTAS</td>
+                <td>04</td>
+                <td bgcolor="#87CEEB">CÓD. PREDIAL DE RENTAS</td>
+            </tr>
+            <tr>
+                <td colspan="2" class="editable" contenteditable="true" style="text-align: center;"></td>
+                <td colspan="2" class="editable" contenteditable="true" style="text-align: center;"></td>
+            </tr>
+        </table>
+
+        <!-- FOTO PRINCIPAL -->
+        <div class="foto-principal">
+            <div class="celda-foto">
+                <span>FOTO PRINCIPAL</span>
+                <input type="file" id="foto1" accept="image/*">
+                <img id="preview1" alt="Foto principal">
+            </div>
+            <div class="celda-foto">
+                <input type="file" id="foto2" accept="image/*">
+                <img id="preview2" alt="Foto adicional">
+            </div>
+            <div class="celda-foto">
+                <input type="file" id="foto3" accept="image/*">
+                <img id="preview3" alt="Foto adicional">
+            </div>
+            <div class="celda-foto">
+                <input type="file" id="foto4" accept="image/*">
+                <img id="preview4" alt="Foto adicional">
+            </div>
+            <div class="celda-foto">
+                <input type="file" id="foto5" accept="image/*">
+                <img id="preview5" alt="Foto adicional">
+            </div>
+        </div>
+    </div>
+
+    <!-- Segunda sección: Ubicación del Predio Catastral -->
+    <div class="section-container">
+        <div class="section-title">UBICACIÓN DEL PREDIO CATASTRAL</div>
+        <div class="ubicacion-container">
+            <!-- Primera fila -->
+            <table>
+                <tr>
+                    <td bgcolor="#87CEEB">05</td>
+                    <td bgcolor="#87CEEB">CÓD. DE VÍA</td>
+                    <td bgcolor="#87CEEB">06</td>
+                    <td bgcolor="#87CEEB">TIPO DE VÍA</td>
+                    <td bgcolor="#87CEEB">07</td>
+                    <td bgcolor="#87CEEB">NOMBRE DE LA VÍA</td>
+                    <td bgcolor="#87CEEB">08</td>
+                    <td bgcolor="#87CEEB">TIPO DE PUERTA</td>
+                    <td bgcolor="#87CEEB">09</td>
+                    <td bgcolor="#87CEEB">N° MUNICIPAL</td>
+                    <td bgcolor="#87CEEB">10</td>
+                    <td bgcolor="#87CEEB">COND. NUMER.</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td></td>
+                    <td>
+                        <select class="select-field">
+                            <option value="">Seleccione</option>
+                            <option>AVENIDA</option>
+                            <option>CALLE</option>
+                            <option>JIRÓN</option>
+                            <option>PASAJE</option>
+                            <option>ALAMEDA</option>
+                            <option>CARRETERA</option>
+                            <option>PROLONGACIÓN</option>
+                            <option>PASEO</option>
+                            <option>MALECÓN</option>
+                            <option>CAMINO</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td class="editable" contenteditable="true" style="width: 200px; text-align: center;"></td>
+                    <td></td>
+                    <td>
+                        <select class="select-field">
+                            <option value="">Seleccione</option>
+                            <option>P. PRINCIPAL</option>
+                            <option>P. SECUNDARIA</option>
+                            <option>GARAGE</option>
+                            <option>ESTACIONAMIENTO</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td class="editable" contenteditable="true" style="width: 200px; text-align: center;"></td>
+                    <td></td>
+                    <td>
+                        <select class="select-field">
+                            <option value="">Seleccione</option>
+                            <option>GENERADO POR MUNICIPIO</option>
+                            <option>AUT. GEN. POR EL TIT. CAT.</option>
+                            <option>GEN. POR EL TEC. CAT.</option>
+                            <option>SIN NÚMERO</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- Segunda fila -->
+            <table style="margin-top: 0;">
+                <tr>
+                    <td bgcolor="#87CEEB">11</td>
+                    <td bgcolor="#87CEEB" style="width: 150px;">TIPO DE EDIFICACIÓN</td>
+                    <td bgcolor="#87CEEB">12</td>
+                    <td bgcolor="#87CEEB" style="width: 150px;">TIPO DE INTERIOR</td>
+                    <td bgcolor="#87CEEB">13</td>
+                    <td bgcolor="#87CEEB">N° INTERIOR</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <select class="select-field">
+                            <option value="">Seleccione</option>
+                            <option>BLOCK</option>
+                            <option>CASA / CHALET</option>
+                            <option>EDIFICIO</option>
+                            <option>PABELLÓN</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td>
+                        <select class="select-field">
+                            <option value="">Seleccione</option>
+                            <option>DEPARTAMENTO</option>
+                            <option>CASA / CHALET</option>
+                            <option>OFICINA</option>
+                            <option>ESTACIONAMIENTO</option>
+                            <option>DEPÓSITO</option>
+                            <option>TENDAL</option>
+                            <option>TIENDA</option>
+                            <option>PUESTO</option>
+                            <option>STAND</option>
+                            <option>OTROS (Especif.)</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td class="editable" contenteditable="true" style="width: 2000px; text-align: center;"></td>
+                </tr>
+            </table>
+
+            <!-- Tercera fila -->
+            <table style="margin-top: 0;">
+                <tr>
+                    <td bgcolor="#87CEEB">14</td>
+                    <td bgcolor="#87CEEB">CÓDIGO HU</td>
+                    <td bgcolor="#87CEEB">15</td>
+                    <td bgcolor="#87CEEB">NOMBRE DE LA HABILITACIÓN URBANA</td>
+                    <td bgcolor="#87CEEB">16</td>
+                    <td bgcolor="#87CEEB">ZONA/SECTOR/ETAPA</td>
+                    <td bgcolor="#87CEEB">17</td>
+                    <td bgcolor="#87CEEB">MANZANA</td>
+                    <td bgcolor="#87CEEB">18</td>
+                    <td bgcolor="#87CEEB">LOTE</td>
+                    <td bgcolor="#87CEEB">19</td>
+                    <td bgcolor="#87CEEB">SUB-LOTE</td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 200px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Tercera sección: Identificación del Titular Catastral -->
+    <div class="section-container">
+        <div class="section-title">IDENTIFICACIÓN DEL TITULAR CATASTRAL</div>
+        <div class="titular-container">
+            <!-- Primera sección -->
+            <table>
+                <tr>
+                    <td bgcolor="#87CEEB">20</td>
+                    <td bgcolor="#87CEEB">TIPO DE TITULAR</td>
+                    <td bgcolor="#FFFF00">
+                        <select class="select-field">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                        </select>
+                    </td>
+                    <td colspan="2" style="font-size: 11px;" bgcolor="#FFFF00">1 = PERSONA NATURAL <br>2 = PERSONA JURÍDICA</td>
+                    <td bgcolor="#87CEEB">21</td>
+                    <td colspan="8" bgcolor="#87CEEB">ESTADO CIVIL</td>
+                    <td>
+                        <select name="" id="">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                        </select>
+                    </td>
+                    <td style="font-size: 7px;" bgcolor="#FFFF00">1 = SOLTERO (A)</td>
+                    <td style="font-size: 7px;" bgcolor="#FFFF00">2 = CASADO (A)</td>
+                    <td style="font-size: 7px;" bgcolor="#FFFF00">3 = DIVORCIADO (A)</td>
+                    <td style="font-size: 7px;" bgcolor="#FFFF00">4 = VIUDO (A)</td>
+                    <td style="font-size: 7px;" bgcolor="#FFFF00">5 = CONVIVIENTE</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td bgcolor="#87CEEB">TIP. DOC. IDENTIDAD</td>
+                    <td>
+                        <select name="" id="">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                        </select>
+                    </td>
+                    <td>23</td>
+                    <td style="font-size: 11px;" bgcolor="#87CEEB">N°<br>DOC</td>
+                    <td colspan="9" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td>24</td>
+                    <td style="font-size: 7px;" bgcolor="#87CEEB">NOMBRES</td>
+                    <td colspan="4" class="editable"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#87CEEB">25</td>
+                    <td colspan="14" bgcolor="#87CEEB">APELLIDO PATERNO</td>
+                    <td bgcolor="#87CEEB">26</td>
+                    <td colspan="6" bgcolor="#87CEEB">APELLIDO MATERNO</td>
+                </tr>
+                <tr>
+                    <td colspan="15" class="editable"></td>
+                    <td colspan="7" class="editable"></td>
+                </tr>
+
+                <tr>
+                    <td>22</td>
+                    <td bgcolor="#87CEEB">TIP. DOC. IDENTIDAD</td>
+                    <td>
+                        <select name="" id="">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                        </select>
+                    </td>
+                    <td>23</td>
+                    <td style="font-size: 11px;" bgcolor="#87CEEB">N°<br>DOC</td>
+                    <td colspan="9" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td>24</td>
+                    <td style="font-size: 11px;" bgcolor="#87CEEB">NOMBRES</td>
+                    <td colspan="4" class="editable"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#87CEEB">25</td>
+                    <td colspan="14" bgcolor="#87CEEB">APELLIDO PATERNO</td>
+                    <td bgcolor="#87CEEB">26</td>
+                    <td colspan="6" bgcolor="#87CEEB">APELLIDO MATERNO</td>
+                </tr>
+                <tr>
+                    <td colspan="15" class="editable"></td>
+                    <td colspan="7" class="editable"></td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" style="font-size: 10px;" bgcolor="#87CEEB">TIPO DE DOC. DE IDENTIDAD</td>
+                    <td colspan="6" style="font-size: 10px;" bgcolor="#FFFF00">01 NO PRESENTO DOCUMENTO <br>02 DNI</td>
+                    <td colspan="6" style="font-size: 10px;" bgcolor="#FFFF00">03 CARNET DE IDENTIDAD DE POLICIA NACIONAL <br>04 CARNET DE IDENTIDAD DE FUERZAS ARMADAS</td>
+                    <td colspan="3" style="font-size: 10px;" bgcolor="#FFFF00">05 PARTIDA DE NACIMIENTO <br>06 PASAPORTE</td>
+                    <td colspan="2" style="font-size: 10px;" bgcolor="#FFFF00">07 CARNET DE EXTRANJERIA <br>08 OTROS (Especif.)</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td bgcolor="#87CEEB">N° DE R.U.C.</td>
+                    <td colspan="13" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td>28</td>
+                    <td bgcolor="#87CEEB">RAZON SOCIAL</td>
+                    <td colspan="5" class="editable"></td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td bgcolor="#87CEEB">PERSONA JURÍDICA</td>
+                    <td>
+                        <select name="" id="">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                        </select>
+                    </td>
+                    <td colspan="4" bgcolor="#FFFF00">01 EMPRESA</td>
+                    <td colspan="5" bgcolor="#FFFF00">02 COOPERATIVA</td>
+                    <td colspan="4" bgcolor="#FFFF00">03 ASOCIACIÓN </td>
+                    <td colspan="3" bgcolor="#FFFF00">04 FUNDACIÓN </td>
+                    <td bgcolor="#FFFF00" class="editable"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Quinta sección: Domicilio Fiscal del Titular Catastral -->
+    <div class="section-container">
+        <div class="section-title">DOMICILIO FISCAL DEL TITULAR CATASTRAL</div>
+        <div class="domicilio-fiscal-container">
+            <table>
+                <tr>
+                    <td>30</td>
+                    <td bgcolor="#87CEEB">UBICACION</td>
+                    <td><select name="" id="">
+                            <option value="">...</option>
+                            <option value="">1</option>
+                            <option value="">2</option>
+                        </select></td>
+                    <td bgcolor="#FFFF00">1 = IGUAL A UU.CC</td>
+                    <td bgcolor="#FFFF00">2 = OTROS (Especificar):</td>
+                    <td>31</td>
+                    <td bgcolor="#87CEEB">DEPARTAMENTO</td>
+                    <td>32</td>
+                    <td bgcolor="#87CEEB">PROVINCIA</td>
+                    <td>33</td>
+                    <td bgcolor="#87CEEB">DISTRITO</td>
+                </tr>
+                <tr>
+                    <td colspan="5" class="editable"></td>
+                    <td colspan="2" class="editable"></td>
+                    <td colspan="2" class="editable"></td>
+                    <td colspan="2" class="editable"></td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td>05</td>
+                    <td bgcolor="#87CEEB">COD.DE VIA</td>
+                    <td>06</td>
+                    <td bgcolor="#87CEEB">TIPO DE VIA</td>
+                    <td>07</td>
+                    <td bgcolor="#87CEEB">NOMBRE DE LA VIA</td>
+                    <td>09</td>
+                    <td bgcolor="#87CEEB">N° MUNICIPAL</td>
+                    <td>13</td>
+                    <td bgcolor="#87CEEB"> N° INTERIOR</td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td>14</td>
+                    <td bgcolor="#87CEEB">CODIGO HU</td>
+                    <td>15</td>
+                    <td bgcolor="#87CEEB">NOMBRE DE LA HABILITACION HURBANA</td>
+                    <td>16</td>
+                    <td bgcolor="#87CEEB"> ZONA/SECTOR/ETAPA</td>
+                    <td>17</td>
+                    <td bgcolor="#87CEEB">MANZANA</td>
+                    <td>18</td>
+                    <td bgcolor="#87CEEB">LOTE</td>
+                    <td>19</td>
+                    <td bgcolor="#87CEEB">SUB-LOTE</td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td bgcolor="#87CEEB">TELEFONO</td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td>35</td>
+                    <td bgcolor="#87CEEB">ANEXO</td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td>36</td>
+                    <td bgcolor="#87CEEB">CORREO ELECTRONICO</td>
+                    <td colspan="4" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Sexta sección: Características de la Titularidad -->
+    <div class="section-container">
+        <div class="section-title">CARACTERÍSTICAS DE LA TITULARIDAD</div>
+        <div class="titularidad-container">
+            <table>
+                <tr>
+                    <td>37</td>
+                    <td bgcolor="#87CEEB">CONDICIÓN DEL TITULAR</td>
+                    <td><select name="" id="">
+                            <option value="">..</option>
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                        </select>
+                    </td>
+                    <td bgcolor="#FFFF00">01 PROPIETARIO UNICO</td>
+                    <td bgcolor="#FFFF00">02 SUCCION INTESTADA</td>
+                    <td bgcolor="#FFFF00">03 POSEEDOR</td>
+                    <td colspan="2" bgcolor="#FFFF00">04 SOCIEDAD CONYUGAL</td>
+                    <td bgcolor="#FFFF00">05 COTITULARIDAD</td>
+                    <td bgcolor="#FFFF00">06 LITIGO</td>
+                    <td colspan="2" bgcolor="#FFFF00">07 otros</td>
+                    <td colspan="3" bgcolor="#FFFF00"></td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td bgcolor="#87CEEB">FORMA DE</td>
+                    <td><select name="" id="">
+                            <option value="">..</option>
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                            <option value="">9</option>
+                            <option value="">10</option>
+                            <option value="">11</option>
+                            <option value="">12</option>
+                            <option value="">13</option>
+                            <option value="">14</option>
+                        </select>
+                    </td>
+                    <td bgcolor="#FFFF00">01 COMPRA VENTA </td>
+                    <td bgcolor="#FFFF00">02 ANTIC. LEGITIMA</td>
+                    <td bgcolor="#FFFF00">03 TESTAMENTO </td>
+                    <td bgcolor="#FFFF00">04 DOMINACION</td>
+                    <td bgcolor="#FFFF00">05 ADJUDICACION</td>
+                    <td bgcolor="#FFFF00">06 FUSION</td>
+                    <td bgcolor="#FFFF00">06 EXPROPIACION</td>
+                    <td bgcolor="#FFFF00">08 PERMUTA</td>
+                    <td>39</td>
+                    <td bgcolor="#87CEEB">FECHA</td>
+                </tr>
+                <tr>
+                    <td colspan="3" bgcolor="#87CEEB">ADQUISICION</td>
+                    <td bgcolor="#FFFF00">09 PRESCRIP. ADQU.</td>
+                    <td bgcolor="#FFFF00">10 CES. DERIACCIONES</td>
+                    <td bgcolor="#FFFF00">11 DONACION PAGO</td>
+                    <td bgcolor="#FFFF00">12 DECL. HEREDEROS</td>
+                    <td bgcolor="#FFFF00">13 POSICION</td>
+                    <td bgcolor="#FFFF00">14 otros</td>
+                    <td class="editable" contenteditable="true" style="width: 110px;"></td>
+                    <td colspan="2" bgcolor="#87CEEB">ADQUISICION</td>
+                    <td><input type="date"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Séptima sección: Descripción del Predio -->
+    <div class="section-container">
+        <div class="section-title">DESCRIPCIÓN DEL PREDIO</div>
+        <div class="descripcion-container">
+            <table>
+                <tr>
+                    <td>40</td>
+                    <td bgcolor="#00bcd4">CLASIFICACION DE PREDIOS</td>
+                    <td><select name="" id="">
+                            <option value="">..</option>
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">4.1</option>
+                            <option value="">4.2</option>
+                            <option value="">4.3</option>
+                            <option value="">4.4</option>
+                            <option value="">4.5</option>
+                            <option value="">4.5</option>
+                            <option value="">4.6</option>
+                            <option value="">4.7</option>
+                            <option value="">4.8</option>
+                            <option value="">4.9</option>
+                            <option value="">4.10</option>
+                            <option value="">4.11</option>
+                            <option value="">4.12</option>
+                            <option value="">4.13</option>
+                            <option value="">4.14</option>
+                            <option value="">4.15</option>
+                            <option value="">4.16</option>
+                            <option value="">4.17</option>
+                            <option value="">4.18</option>
+                        </select>
+                    </td>
+                    <td bgcolor="#ffeb3b">01 CASA HABITACION</td>
+                    <td bgcolor="#ffeb3b">02 TIENDA-DEPOSITO-ALMACEN</td>
+                    <td bgcolor="#ffeb3b">03 PREDIO EN EDIFICIO</td>
+                    <td bgcolor="#ffeb3b">04 OTROS (Especif.)</td>
+                    <td bgcolor="#ffeb3b">05 TERRENO SIN CONSTRUIR</td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td bgcolor="#ffeb3b">4.1 CLINICA</td>
+                    <td bgcolor="#ffeb3b">4.2 HOSPITAL</td>
+                    <td bgcolor="#ffeb3b">4.3 CINE, TEATRO</td>
+                    <td bgcolor="#ffeb3b">4.4 INDUSTRIA</td>
+                    <td bgcolor="#ffeb3b">4.5 TALLER</td>
+                    <td bgcolor="#ffeb3b">4.6 IGLESIA/TEMPLO</td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td bgcolor="#ffeb3b">4.7 CENTRO DE ENSEÑANZA</td>
+                    <td bgcolor="#ffeb3b">4.8 SERVICIO DE COMIDA</td>
+                    <td bgcolor="#ffeb3b">4.9 PARQUE</td>
+                    <td bgcolor="#ffeb3b">4.10 CEMENTERIO</td>
+                    <td bgcolor="#ffeb3b">4.11 SUB ESTACION</td>
+                    <td bgcolor="#ffeb3b">4.12 BANCO FINANCIERA</td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td bgcolor="#ffeb3b">4.13 TERMINAL DE TRANSPORTE</td>
+                    <td bgcolor="#ffeb3b">4.14 MERCADO</td>
+                    <td bgcolor="#ffeb3b">4.15 CLUB SOCIAL</td>
+                    <td bgcolor="#ffeb3b">4.16 CLUB DE ESPARCIAMIENTO</td>
+                    <td bgcolor="#ffeb3b">4.17 PLAYA DE ESTACIONAMIENTO</td>
+                    <td bgcolor="#ffeb3b">4.18 OTROS</td>
+                    <td class="editable" contenteditable="true" style="width: 100px;"></td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td>41</td>
+                    <td bgcolor="#00bcd4">PREDIO</td>
+                    <td><select name="" id="">
+                            <option value="">..</option>
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                            <option value="">5</option>
+                            <option value="">6</option>
+                            <option value="">7</option>
+                            <option value="">8</option>
+                            <option value="">9</option>
+                            <option value="">10</option>
+                            <option value="">11</option>
+                            <option value="">12</option>
+                            <option value="">13</option>
+                        </select>
+                    </td>
+                    <td bgcolor="#ffeb3b">01 GALERIA</td>
+                    <td bgcolor="#ffeb3b">02 MERCADO</td>
+                    <td bgcolor="#ffeb3b">03 CAMPO TEMPORAL</td>
+                    <td bgcolor="#ffeb3b">04 CENTRO COMERCIAL</td>
+                    <td bgcolor="#ffeb3b">05 QUINTA</td>
+                    <td bgcolor="#ffeb3b">06 CALLEJON</td>
+                    <td bgcolor="#ffeb3b">07 PREDIO INDEPENDIENTE</td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td bgcolor="#00bcd4">CATASTRAL EN</td>
+                    <td bgcolor="#ffeb3b">08 SOLAR</td>
+                    <td bgcolor="#ffeb3b">09 CORRALON</td>
+                    <td bgcolor="#ffeb3b">10 AZOTEA</td>
+                    <td bgcolor="#ffeb3b">11 AIRES</td>
+                    <td bgcolor="#ffeb3b">12 PREDIO EN EDIFICIO</td>
+                    <td bgcolor="#ffeb3b">13 OTROS(Especif)</td>
+                    <td class="editable" contenteditable="true" style="width: 130px;"></td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td>42</td>
+                    <td bgcolor="#00bcd4">CODIGO DE USO</td>
+                    <td>43</td>
+                    <td bgcolor="#00bcd4">USO DEL PREDIO CATASTRAL(Descripción)</td>
+                    <td>44</td>
+                    <td bgcolor="#00bcd4">ZONIFICACIÓN</td>
+                </tr>
+                <tr>
+                    <td colspan="2"><input type="number"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td>45</td>
+                    <td bgcolor="#00bcd4">AREA DE TERRENO ADQUIRIDO(M2)</td>
+                    <td>46</td>
+                    <td bgcolor="#00bcd4">AREA DE TERRENO VERIFICADA(M2)</td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                </tr>
+            </table>
+            <table>
+                <tr>
+                    <td bgcolor="#00bcd4">LINDEROS DE LOTE(ML)</td>
+                    <td>47</td>
+                    <td bgcolor="#00bcd4">MEDIDA DE CAMPO</td>
+                    <td>48</td>
+                    <td bgcolor="#00bcd4">COLINDANCIAS EN CAMPO</td>
+                </tr>
+                <tr>
+                    <td bgcolor="#00bcd4">FRENTE</td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#00bcd4">DERECHA</td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#00bcd4">IZQUIERDA</td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#00bcd4">FONDO</td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Octava sección: Servicios del Predio -->
+    <div class="section-container">
+        <div class="section-title">SERVICIOS DEL PREDIO</div>
+        <table>
+            <tr>
+                <td>49</td>
+                <td bgcolor="#00bcd4">LUZ</td>
+                <td>50</td>
+                <td bgcolor="#00bcd4">AGUA</td>
+                <td>51</td>
+                <td bgcolor="#00bcd4">TELÉFONO</td>
+                <td>52</td>
+                <td bgcolor="#00bcd4">DESAGUE</td>
+                <td>53</td>
+                <td bgcolor="#00bcd4">GAS</td>
+                <td>54</td>
+                <td bgcolor="#00bcd4">INTERNET</td>
+                <td>55</td>
+                <td bgcolor="#00bcd4">CONECTA A TV POR CABLE O SATELITAL</td>
+                <td bgcolor="#ffeb3b">1 - SI</td>
+                <td bgcolor="#ffeb3b">0 - NO</td>
+            </tr>
+            <tr>
+                <td colspan="2" bgcolor="#00bcd4">N° SUMI LUZ</td>
+                <td colspan="6" class="editable" contenteditable="true"></td>
+                <td colspan="2" bgcolor="#00bcd4">N° CONTRATO AGUA</td>
+                <td colspan="6" class="editable" contenteditable="true"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Novena sección: Construcciones -->
+    <div class="section-container">
+        <div>
+            <div class="section-title">CONSTRUCCIONES</div>
+            <table>
+                <tr>
+                    <td>56</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">N° PISO</td>
+                    <td>57</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">FECHA <br>DE</td>
+                    <td>58</td>
+                    <td bgcolor="#00bcd4">...</td>
+                    <td>59</td>
+                    <td bgcolor="#00bcd4">...</td>
+                    <td>60</td>
+                    <td bgcolor="#00bcd4">...</td>
+                    <td bgcolor="#00bcd4" colspan="14"></td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">AREA CONSTRIDA(M2)</td>
+                    <td>69</td>
+                    <td bgcolor="#00bcd4">...</td>
+                </tr>
+                <tr>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">SOTANO</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">CONSTTRUCCION</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">MEP</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">ECS</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">ECC</td>
+                    <td bgcolor="#00bcd4" colspan="4" style="font-size:10px;">ESTRUCCTURAS</td>
+                    <td bgcolor="#00bcd4" colspan="8" style="font-size:10px;">ACABADOS</td>
+                    <td>67</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">INST.</td>
+                    <td colspan="">68</td>
+                    <td bgcolor="#00bcd4"></td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">UCA</td>
+                </tr>
+                <tr>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">MEZZANINE</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">MES</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">AÑO</td>
+                    <td bgcolor="#00bcd4" colspan="2"></td>
+                    <td bgcolor="#00bcd4" colspan="2"></td>
+                    <td bgcolor="#00bcd4" colspan="2"></td>
+                    <td>61</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">MUROS Y COLUMNAS</td>
+                    <td>62</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">TECHOS</td>
+                    <td>63</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">PISOS</td>
+                    <td>64</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">PUERTAS Y VENTANAS</td>
+                    <td>65</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">REVESTIMINETOS</td>
+                    <td>66</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px;">BAÑOS</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">ELECTRICAS SANITARIAS</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px;">AREA VERIFICADA</td>
+                    <td bgcolor="#00bcd4" colspan="2"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;" class="editable"></td>
+                    <td class="editable"></td>
+                    <td class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;" class="editable"></td>
+                    <td class="editable"></td>
+                    <td class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;" class="editable"></td>
+                    <td class="editable"></td>
+                    <td class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;" class="editable"></td>
+                    <td class="editable"></td>
+                    <td class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                    <td colspan="2" class="editable" style="text-align: center;"></td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">MEP: MATERIAL ESTRUC. PREDOMINANTE</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">ECS: ESTADO DE CONSERVACIÓN</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">ECC: ESTADO DE LA CONSTRUCCIÓN</td>
+                    <td colspan="2" bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">UCA: UBICACIÓN DE LA CONSTRUCCIÓN EN RELACIÓN AL ÁREA</td>
+                    <td style="font-size:10px; text-align:left;">70</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px; text-align:left;">% SW BIEN BIEN COMUN</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px; text-align:left;">TERRENO</td>
+                    <td bgcolor="#00bcd4" style="font-size:10px; text-align:left;">CONSTR.</td>
+                </tr>
+                <tr>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">1 CONCRETO</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">1 MUY BUENO</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">1 TERMINADO</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">01 EN RETIRO MUNICIPAL</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">05 ALTURA NO REGLAMENTARIA</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px; text-align:left;">LEGAL</td>
+                    <td class="editable" contenteditable="true" style="text-align: center;"></td>
+                    <td class="editable" contenteditable="true" style="text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">2 LADRILLO</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">2 BUENO</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">2 EN CONSTRUCCION</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">02 EN LA VÍA PÚBLICA</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">06 EN PARQUE</td>
+                    <td bgcolor="#00bcd4" colspan="2" style="font-size:10px; text-align:left;">FISICO</td>
+                    <td class="editable" contenteditable="true" style="text-align: center;"></td>
+                    <td class="editable" contenteditable="true" style="text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">3 ADOBE</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">3 REGULAR</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">3 INCONCLUSA</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">03 EN BIEN COMÚN</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">07 EN BIEN COMUN</td>
+                </tr>
+                <tr>
+                    <td bgcolor="#ffeb3b"></td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">4 MALO</td>
+                    <td bgcolor="#ffeb3b" style="font-size:10px; text-align:left;">4 EN RUINAS</td>
+                    <td bgcolor="#ffeb3b"></td>
+                    <td bgcolor="#ffeb3b"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Décima sección: Obras Complementarias y Documentos -->
+    <div class="section-container">
+        <div class="section-title">OBRAS COMPLEMENTARIAS/OTRAS INSTALACIONES</div>
+        <table>
+            <tr>
+                <td>71</td>
+                <td>72</td>
+                <td bgcolor="#00bcd4" style="width: 400px;"></td>
+                <td>57</td>
+                <td bgcolor="#00bcd4" style="width: 50px;">FECHA DE C.</td>
+                <td>58</td>
+                <td bgcolor="#00bcd4" style="width: 5px;"></td>
+                <td>59</td>
+                <td bgcolor="#00bcd4" style="width: 5px;"></td>
+                <td>60</td>
+                <td bgcolor="#00bcd4" style="width: 5px;"></td>
+                <td>73</td>
+                <td bgcolor="#00bcd4" style="width: 8px;"></td>
+                <td>74</td>
+                <td bgcolor="#00bcd4" style="width: 8px;"></td>
+                <td>69</td>
+                <td bgcolor="#00bcd4" style="width: 8px;"></td>
+            </tr>
+            <tr>
+                <td bgcolor="#00bcd4" style="width: 30px;">CODIGO</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 425px;">DESCRPCION</td>
+                <td bgcolor="#00bcd4" style="width: 40px;">MES</td>
+                <td bgcolor="#00bcd4" style="width: 30px;">AÑO</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 30px;">MED</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 30px;">ECS</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 30px;">ECC</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 33.20px;">PRODUCTO <br>TOTAL</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 33.20px;">UNIDAD DE MEDIDA</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 30px;">UCA</td>
+            </tr>
+            <tr>
+                <td style="width: 33px;" class="editable" contenteditable="true"></td>
+                <td style="width: 425px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 40px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 37px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 33.20px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" colspan="2" contenteditable="true"></td>
+            </tr>
+            <tr>
+                <td style="width: 33px;" class="editable" contenteditable="true"></td>
+                <td style="width: 425px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 40px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 37px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 33.20px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" colspan="2" contenteditable="true"></td>
+            </tr>
+            <tr>
+                <td style="width: 33px;" class="editable" contenteditable="true"></td>
+                <td style="width: 425px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 40px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 37px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 33.20px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" colspan="2" contenteditable="true"></td>
+            </tr>
+            <tr>
+                <td style="width: 33px;" class="editable" contenteditable="true"></td>
+                <td style="width: 425px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 40px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 37px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 33.20px;" colspan="2" class="editable" contenteditable="true"></td>
+                <td style="width: 30px;" class="editable" colspan="2" contenteditable="true"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Undécima sección: Documentos -->
+    <div class="section-container">
+        <div class="section-title">DOCUMENTOS</div>
+        <table>
+            <tr>
+                <td>79</td>
+                <td bgcolor="#00bcd4" style="width: 50px;">TIPO DE</td>
+                <td>76</td>
+                <td bgcolor="#00bcd4" style="width:80px;"></td>
+                <td>77</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 45px;">FECHA</td>
+                <td>78</td>
+                <td bgcolor="#00bcd4" style="width: 70px;">ÁREA</td>
+                <td>75</td>
+                <td bgcolor="#00bcd4" style="width: 60px;">TIPO DE</td>
+                <td>76</td>
+                <td bgcolor="#00bcd4" style="width: 115px;"></td>
+                <td>77</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 45px;">FECHA</td>
+                <td>78</td>
+                <td bgcolor="#00bcd4" style="width: 70px;">ÁREA</td>
+            </tr>
+
+            <tr>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 75px;">DOCUMENTO</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 105px;">DOCUMENTO</td>
+                <td bgcolor="#00bcd4" style="width: 20px;">DIA</td>
+                <td bgcolor="#00bcd4" style="width: 20px;">MES</td>
+                <td bgcolor="#00bcd4" style="width: 20px;">AÑO</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 95px;">AUTORIZADA</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width:85px;">DOCUMENTO</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width:140px;">N° DE DOCUMENTO</td>
+                <td bgcolor="#00bcd4" style="width: 20px;">DIA</td>
+                <td bgcolor="#00bcd4" style="width: 20px;">MES</td>
+                <td bgcolor="#00bcd4" style="width: 20px;">AÑO</td>
+                <td bgcolor="#00bcd4" colspan="2" style="width: 95px;">AUTORIZADA</td>
+            </tr>
+
+            <tr>
+                <!-- Primer grupo -->
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td class="editable" id="dia1" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="mes1" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="anio1" contenteditable="true" style="width: 50px; text-align: center;"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <!-- Segundo grupo -->
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td class="editable" id="dia2" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="mes2" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="anio2" contenteditable="true" style="width: 50px; text-align: center;"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+            </tr>
+            <tr>
+                <!-- Primer grupo -->
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td class="editable" id="dia1" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="mes1" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="anio1" contenteditable="true" style="width: 50px; text-align: center;"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <!-- Segundo grupo -->
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td class="editable" id="dia2" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="mes2" contenteditable="true" style="width: 30px; text-align: center;"></td>
+                <td class="editable" id="anio2" contenteditable="true" style="width: 50px; text-align: center;"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td bgcolor="#ffeb3b" style="width: 770px;">TIPO DE DOCUMENTOS</td>
+            </tr>
+        </table>
+        <table>
+            <tr>
+                <td bgcolor="#ffeb3b">01 CONFORMIDAD DE OBRA</td>
+                <td bgcolor="#ffeb3b">04 DECLARACION JURADA AUTOVALUDO</td>
+                <td bgcolor="#ffeb3b">07 ESCRITURA PUBLICA</td>
+                <td bgcolor="#ffeb3b">10 CONSTANCIA DE POSECIÓN</td>
+                <td bgcolor="#ffeb3b">13 HOJA INFORMATIVA CATASTRAL</td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffeb3b">02 LICENCIA DE CONSTRUCCION</td>
+                <td bgcolor="#ffeb3b">05 RESOLUCION DE EXONERACION</td>
+                <td bgcolor="#ffeb3b">08 MINUTA COMPRA VENTA</td>
+                <td bgcolor="#ffeb3b">11 PARTIDA DE DEFUNCION</td>
+                <td bgcolor="#ffeb3b">14 PARTIDA DE NACIMIENTO</td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffeb3b">03 DECLARATORIA DE FABRICA</td>
+                <td bgcolor="#ffeb3b">06 PODERES</td>
+                <td bgcolor="#ffeb3b">09 DOC. PRIVADO DE TRANFERENCIA</td>
+                <td bgcolor="#ffeb3b">12 CERTIFICADO CATASTRAL</td>
+                <td bgcolor="#ffeb3b"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Duodécima sección: Inscripción del Predio Catastral -->
+    <div class="section-container">
+        <div class="section-title">INSCRIPCIÓN DEL PREDIO CATASTRAL EN EL REGISTRO DE PREDIOS</div>
+        <table>
+            <tr>
+                <td>79</td>
+                <td bgcolor="#00bcd4">TIPO DE PARTIDA REGISTRAL</td>
+                <td>80</td>
+                <td bgcolor="#00bcd4">NUMERO</td>
+                <td>81</td>
+                <td bgcolor="#00bcd4">FOJAS</td>
+                <td>82</td>
+                <td bgcolor="#00bcd4">ASIENTO</td>
+                <td>83</td>
+                <td bgcolor="#00bcd4" colspan="3">FECHA DE INSCRIPCION DEL PREDIO</td>
+                <td>84</td>
+                <td bgcolor="#00bcd4">DECLARATORIA DE FABRICA</td>
+                <td>85</td>
+                <td bgcolor="#00bcd4">AS. INSC. DE FABRICA</td>
+                <td>86</td>
+                <td bgcolor="#00bcd4" colspan="3">FECHA DE INSCRIPCION DE TABLA</td>
+            </tr>
+            <tr>
+                <td bgcolor="#ffeb3b" colspan="2" style="font-size:10px; text-align:left;">01 TOMO 03 PART. ELECTRÓNICA <br>02 FICHA 04 CÓDIGO DE PREDIO</td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td colspan=""></td>
+                <td class="editable" id="dia2" contenteditable="true" style="width: 40px; text-align: center;"></td>
+                <td class="editable" id="mes2" contenteditable="true" style="width: 40px; text-align: center;"></td>
+                <td class="editable" id="anio2" contenteditable="true" style="width: 50px; text-align: center;"></td>
+                <td bgcolor="#ffeb3b" colspan="2" style="font-size:10px; text-align:left;">01 = FAB. INSCRITA <br>02 = FAB. NO INSCRITA</td>
+                <td colspan="2" class="editable" contenteditable="true"></td>
+                <td></td>
+                <td class="editable" id="dia2" contenteditable="true" style="width: 40px; text-align: center;"></td>
+                <td class="editable" id="mes2" contenteditable="true" style="width: 40px; text-align: center;"></td>
+                <td class="editable" id="anio2" contenteditable="true" style="width: 50px; text-align: center;"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Decimotercera sección: Evaluación del Predio Catastral -->
+    <div class="section-container">
+        <div class="section-title">EVALUACIÓN DEL PREDIO CATASTRAL</div>
+        <table>
+            <tr>
+                <td>87</td>
+                <td colspan="7" bgcolor="#00bcd4">ÁREA DE TERRENO INVADIDA (M2)</td>
+            </tr>
+            <tr>
+                <td bgcolor="#00bcd4">EN LOTE COLINDANTE</td>
+                <td class="editable" contenteditable="true" style="width: 80px;"></td>
+                <td bgcolor="#00bcd4">EN ÁREA PÚBLICA </td>
+                <td class="editable" contenteditable="true" style="width: 80px;"></td>
+                <td bgcolor="#00bcd4">EN JARDÍN DE AISLAMIENTO</td>
+                <td class="editable" contenteditable="true" style="width: 80px;"></td>
+                <td bgcolor="#00bcd4">EN ÁREA INTANGIBLE</td>
+                <td class="editable" contenteditable="true" style="width: 80px;"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Decimocuarta sección: Información Complementaria -->
+    <div class="section-container">
+        <div class="section-title">INFORMACIÓN COMPLEMENTARIA</div>
+        <div class="descripcion-container">
+            <table border="1" cellspacing="0" cellpadding="2" style="border-collapse: collapse; text-align:center;">
+                <tr>
+                    <td>88</td>
+                    <td bgcolor="#00bcd4">CONDICIÓN DEL DECLARANTE</td>
+                    <td><select name="" id="">
+                            <option value="">..</option>
+                            <option value="">01</option>
+                            <option value="">02</option>
+                            <option value="">03</option>
+                            <option value="">04</option>
+                            <option value="">05</option>
+                            <option value="">06</option>
+                        </select>
+                    </td>
+                    <td bgcolor="#ffeb3b">01 TITULAR CATASTRAL</td>
+                    <td bgcolor="#ffeb3b">02 REPRESENTANTE LEGAL</td>
+                    <td bgcolor="#ffeb3b">03 ARRENDATARIO</td>
+                    <td colspan="2" bgcolor="#ffeb3b">04 FAMILIAR</td>
+                    <td colspan="2" bgcolor="#ffeb3b">05 VECINO</td>
+                    <td colspan="3" bgcolor="#ffeb3b">06 OTROS (Especif.)</td>
+                    <td class="editable" contenteditable="true" style="width: 100px;"></td>
+                </tr>
+                <tr>
+                    <td>89</td>
+                    <td colspan="7" bgcolor="#00bcd4">IDENTIFICACIÓN DE LOS LITIGANTES</td>
+                    <td>90</td>
+                    <td colspan="5" bgcolor="#00bcd4">ESTADO DE LLENADO DE LA FICHA</td>
+                </tr>
+                <tr>
+                    <td colspan="2" bgcolor="#00bcd4">TD</td>
+                    <td bgcolor="#00bcd4">N° DOCUMENTO</td>
+                    <td colspan="3" bgcolor="#00bcd4">APELLIDOS Y NOMBRES DE LOS LITIGANTES</td>
+                    <td colspan="2" bgcolor="#00bcd4">CÓDIGO DEL CONTRIBUYENTE</td>
+                    <td colspan="3" bgcolor="#ffeb3b">1 = FICHA COMPLETA</td>
+                    <td colspan="4" bgcolor="#ffeb3b">3 = COMPLETADA EN OFICINA</td>
+                </tr>
+                <tr>
+                    <td style="width: 80px;" class="editable"></td>
+                    <td style="width: 80px;" class="editable"></td>
+                    <td class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="3" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="3" bgcolor="#ffeb3b">2 = FICHA IMCOMPLETA</td>
+                    <td colspan="4" bgcolor="#ffeb3b">4 = COMPLETADA EN CONTROL EXTERIOR</td>
+                </tr>
+                <tr>
+                    <td class="editable"></td>
+                    <td class="editable"></td>
+                    <td class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td colspan="3" class="editable" contenteditable="true"></td>
+                    <td colspan="2" class="editable" contenteditable="true" style="width: 150px; text-align: center;"></td>
+                    <td>91</td>
+                    <td bgcolor="#00bcd4">N° DE HABITANTES</td>
+                    <td class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                    <td>92</td>
+                    <td bgcolor="#00bcd4">N° DE FAMILIAS</td>
+                    <td class="editable" contenteditable="true" style="width: 100px; text-align: center;"></td>
+                </tr>
+                <tr>
+                    <td>93</td>
+                    <td colspan="2" bgcolor="#00bcd4">MANTENIMIENTO</td>
+                    <td><select name="" id="">
+                            <option value=""></option>
+                            <option value="">1</option>
+                            <option value="">2</option>
+                            <option value="">3</option>
+                            <option value="">4</option>
+                        </select>
+                    </td>
+                    <td colspan="5" bgcolor="#ffeb3b">1 = POR SER PREDIO CATASTRAL NUEVO </td>
+                    <td colspan="6" bgcolor="#ffeb3b">3 = POR CAMBIO DEL TITULAR CATASTRAL</td>
+                </tr>
+                <tr>
+                    <td colspan="4" bgcolor="#00bcd4"></td>
+                    <td colspan="5" bgcolor="#ffeb3b">2 = POR VARIACIÓN EN LA CONSTRUCCIÓN </td>
+                    <td colspan="6" bgcolor="#ffeb3b">4 = POR CAMBIO DE USO</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Decimoquinta sección: Observaciones -->
+    <div class="section-container">
+        <div class="section-title">OBSERVACIONES </div>
+        <table>
+            <tr>
+                <td class="editable"><br><br><br></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Decimosexta sección: Declaración -->
+    <div class="section-container">
+        <table>
+            <tr>
+                <td>DECLARO BAJO JURAMENTO QUE LOS DATOS CONSIGNADOS EN LA DECLARACIÓN SON VERDADEROS. LA FICHA
+                    CATASTRAL CERTIFICA LA EXISTENCIA Y CARACTERÍSTICAS DEL PREDIO. ESTA FICHA NO
+                    GENERA DERECHO DE PROPIEDAD, NI REGULARIZA LAS OBLIGACIONES MUNICIPALES.
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Decimoséptima sección: Firmas -->
+    <div class="section-container">
+        <table>
+            <tr>
+                <td>94</td>
+                <td>FIRMA DEL DECLARANTE</td>
+                <td>95</td>
+                <td>FIRMA DEL SUPERVISOR</td>
+                <td>96</td>
+                <td>FIRMA DEL TÉCNICO CATASTRAL</td>
+                <td>97</td>
+                <td>V°B° DEL VERIFICADOR CATASTRAL</td>
+            </tr>
+            <tr>
+                <td colspan="2"><br><br><br><br><br><br><br><b><br></td>
+                <td colspan="2"></td>
+                <td colspan="2"></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td colspan="2">DNI</td>
+                <td colspan="2">DNI</td>
+                <td colspan="2">DNI</td>
+                <td colspan="2">DNI</td>
+            </tr>
+            <tr>
+                <td colspan="2">NOMBRES</td>
+                <td colspan="2">NOMBRES</td>
+                <td colspan="2">NOMBRES</td>
+                <td colspan="2">NOMBRES</td>
+            </tr>
+            <tr>
+                <td colspan="2">APELLIDOS: <br><br><br> </td>
+                <td colspan="2">APELIIDOS: <br><br><br></td>
+                <td colspan="2">APELLIDOS: <br><br><br></td>
+                <td colspan="2">APELLIDOS: <br><br><br></td>
+            </tr>
+            <tr>
+                <td colspan="2">FECHA:</td>
+                <td colspan="2">FECHA:</td>
+                <td colspan="2">FECHA:</td>
+                <td colspan="2">FECHA:</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Botones de acción -->
+    <div class="action-buttons">
+        <button id="printBtn">Imprimir ficha</button>
+    </div>
+
+    <script>
+        // Función para imprimir la ficha
+        document.getElementById('printBtn').addEventListener('click', () => window.print());
+    </script>
+</body>
+<script src="js.js"></script>
+</html>
